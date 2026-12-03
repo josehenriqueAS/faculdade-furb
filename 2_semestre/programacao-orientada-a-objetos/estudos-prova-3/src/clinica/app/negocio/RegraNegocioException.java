@@ -1,0 +1,10 @@
+ package clinica.app.negocio;
+
+public class RegraNegocioException extends Exception{
+
+    public RegraNegocioException(String mensagem){
+        super(mensagem);
+    }
+
+    
+}
